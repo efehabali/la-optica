@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Native build products
+build/
+dist/
+*.obj
+*.exp
+*.lib
+
+# Keep the locally built extension out of source control.
+*.pyd
+
+# Editors and runtime logs
+.vs/
+*.log
+
+# Local credentials and environment overrides
+.env
+.env.*
+.envrc
+.streamlit/secrets.toml
+.pypirc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local agent settings and generated QA files
+.agents/
+.claude/
+.qa/
+node_modules/
+
+# Machine-specific dependency snapshot
+/requirements_locked.txt
+
+# Personal, historical, and generated material pending publication review
+arsiv/
+research_notes/
+reports/
+baseline_kayit/
+examples/
+output_figures/
+results/
+saved_designs/
+optical_lens_simulator/output_figures/
+optical_lens_simulator/results/
+optical_lens_simulator/saved_designs/
+/assets/
+*.docx
+*.zip
+ISIN_IZLEME_BASLANGIC_KAYDI_2026-11-12.md
+PROJE_DURUM_VE_TEKNIK_RAPOR_2026-11-12.md
+foton_deneyi/foton-uzay-zaman.html
+foton_deneyi/kayit.json
+foton_deneyi/*.png
+paylasim/Foton_Kaydi_Goruntuleyici.html

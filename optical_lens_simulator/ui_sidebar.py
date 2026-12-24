@@ -1,0 +1,2 @@
+"""Sidebar UI helpers placeholder."""
+

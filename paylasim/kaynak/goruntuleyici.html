@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Optica · Nokta kaydı görüntüleyici</title>
+<style>
+:root{font:16px system-ui;color:#162b3b;background:#f5f7f9;accent-color:#17696a}
+*{box-sizing:border-box}body{margin:0;padding:24px;max-width:1450px;margin-inline:auto}
+h1{font-size:25px;font-weight:500;margin:0 0 10px}p{margin:0;line-height:1.5;color:#475d6c}
+button,select,input{font:inherit}button,select{padding:9px 12px;border:1px solid #b1c3cc;border-radius:5px;background:#fff;color:#163747}
+button{cursor:pointer}button:disabled,input:disabled,select:disabled{opacity:.5;cursor:default}
+label{display:flex;align-items:center;gap:8px}#drop{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:20px;margin:22px 0;border:2px dashed #83a8b3;border-radius:8px;background:#fff}
+#drop.dragging{background:#e1f2f0;border-color:#17696a}#filename{overflow-wrap:anywhere;color:#475d6c}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:16px 0}#plot{height:540px;width:100%}
+#error{color:#9b2730;margin-bottom:12px;white-space:pre-wrap}#details{display:flex;flex-wrap:wrap;gap:12px 24px;margin:16px 0;font-variant-numeric:tabular-nums}
+#selected{font-variant-numeric:tabular-nums;line-height:1.6}#timeline{width:100%}.tablewrap{overflow-x:auto;margin-top:14px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:10px;border-bottom:1px solid #ccd8df;text-align:left;white-space:nowrap}th{font-weight:500}
+summary{cursor:pointer;padding:12px 0}#lens-details{line-height:1.6;white-space:pre-wrap}#empty{padding:70px 15px;text-align:center;color:#526e7c}
+[hidden]{display:none!important}@media(max-width:600px){body{padding:14px}#plot{height:420px}h1{font-size:22px}}
+</style>
+<!--PLOTLY-->
+</head>
+<body>
+<h1>Nokta kaydı görüntüleyici</h1>
+<p>JSON dosyasını bu pencereye sürükleyin veya Dosya seç düğmesini kullanın. Dosya bu tarayıcıda açılır.</p>
+<div id="drop"><button id="choose">Dosya seç</button><input id="file" type="file" accept=".json,application/json" hidden><span id="filename">Bir JSON dosyası bekleniyor</span></div>
+<div id="error" role="alert"></div>
+<div id="empty">Kayıt yüklendiğinde üç boyutlu yol burada görünür.</div>
+<main id="viewer" hidden>
+<div id="details" aria-live="polite"></div>
+<div class="controls">
+<label id="run-field">Adım kaydı <select id="run"></select></label>
+<label>Görünüm <select id="mode"><option value="lines+markers">Çizgi ve noktalar</option><option value="lines">Çizgi</option><option value="markers">Noktalar</option></select></label>
+<label>Nokta boyutu <input id="size" aria-label="Nokta boyutu" type="range" min="1" max="9" value="3"></label>
+<label><input id="lens" type="checkbox" checked>Mercek yüzeyleri</label>
+<button id="fit">Görünümü sığdır</button>
+</div>
+<div id="plot" aria-label="Üç boyutlu nokta yolu"></div>
+<div class="controls"><button id="play">Oynat</button><label>Zamanda veya kayıtta gezin <input id="timeline" type="range" min="0" max="1" value="0"></label></div>
+<div id="selected" aria-live="off"></div>
+<details open><summary>Yüzey geçişleri ve uç noktalar</summary><div class="tablewrap"><table><thead><tr><th>Kayıt</th><th>Olay</th><th>t (ps)</th><th>x (mm)</th><th>y (mm)</th><th>z (mm)</th><th>n</th></tr></thead><tbody id="events"></tbody></table></div></details>
+<details><summary>Dosyadaki lens ve hesap bilgileri</summary><div id="lens-details"></div></details>
+</main>
+<script>
+/*VIEWER_SCRIPT*/
+</script>
+</body>
+</html>

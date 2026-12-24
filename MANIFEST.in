@@ -1,0 +1,7 @@
+include LICENSE
+include run_app.bat
+include optical_lens_simulator/README.md
+include optical_lens_simulator/requirements.txt
+recursive-include optical_lens_simulator *.py
+recursive-include optical_lens_simulator/native *.cpp *.hpp *.md
+recursive-include optical_lens_simulator/assets *.html *.js

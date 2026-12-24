@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61", "wheel", "pybind11>=2.11"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optical-lens-simulator"
+version = "0.1.0"
+description = "Interactive optical lens ray tracing and spot analysis simulator."
+readme = "optical_lens_simulator/README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Optical Lens Simulator Contributors" }
+]
+dependencies = [
+  "numpy>=1.21.0",
+  "pandas>=1.3.0",
+  "matplotlib>=3.4.0",
+  "plotly>=5.0.0",
+  "streamlit>=1.0.0",
+  "scipy>=1.7.0",
+]
+
+[project.scripts]
+optical-lens-simulator = "optical_lens_simulator.main:main"
+
+[tool.setuptools]
+packages = ["optical_lens_simulator"]
+include-package-data = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

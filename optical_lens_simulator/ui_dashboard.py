@@ -1,0 +1,2 @@
+"""Dashboard UI helpers placeholder."""
+
