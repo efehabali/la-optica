@@ -518,6 +518,10 @@ Optimize by:
 - Using lower mesh resolution
 - Disabling unnecessary visualizations
 
+## How it was made
+
+Built with help from AI coding tools. Design decisions and checks are mine.
+
 ## License
 
 Released under the MIT License. See the `LICENSE` file in the repository root.
