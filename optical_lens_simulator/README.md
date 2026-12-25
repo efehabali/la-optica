@@ -513,7 +513,7 @@ Optimize by:
 
 ## License
 
-This project is provided as-is for educational and research purposes.
+Released under the MIT License. See the `LICENSE` file in the repository root.
 
 ## Contributing
 

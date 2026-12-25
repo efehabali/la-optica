@@ -53,7 +53,8 @@ An interactive Python application for designing optical lenses and simulating th
 
 1. **Clone or download the project**:
 ```bash
-cd optical_lens_simulator
+git clone https://github.com/efehabali/la-optica.git
+cd la-optica
 ```
 
 2. **Create a virtual environment** (recommended):
@@ -62,18 +63,20 @@ python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 ```
 
-3. **Install dependencies**:
-```bash
-pip install -r requirements.txt
-```
-
-For editable local development:
-
+3. **Install the package and build the C++ engine**:
 ```bash
 pip install -e .
 ```
 
-The dependency declarations are in `requirements.txt` and `pyproject.toml`. A portable dependency lock and verification of a clean install, the native build, the test suite, and Streamlit startup are pending for this snapshot.
+This step compiles the ray-tracing core, so you need a C++17 compiler: Visual Studio Build Tools on Windows, Xcode Command Line Tools on macOS, or GCC/Clang on Linux. Without it, the simulator and most of the tests will not run.
+
+4. **Run the tests** (optional):
+```bash
+pip install pytest
+python -m pytest
+```
+
+The dependency declarations are in `requirements.txt` and `pyproject.toml`. The native build and the test suite have been checked on Windows with Python 3.13. Other platforms and Python versions are untested.
 
 ## Quick Start
 
@@ -517,7 +520,7 @@ Optimize by:
 
 ## License
 
-This project is provided as-is for educational and research purposes.
+Released under the MIT License. See the `LICENSE` file in the repository root.
 
 ## Contributing
 
